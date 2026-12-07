@@ -34,7 +34,7 @@ dynamic = ["version"]
 keywords = ["invenio", "inveniordm", "rdm", "sitemap"]
 license = { file = "LICENSE" }
 name = "invenio-sitemap"
-readme = "README.rst"
+readme = "README.md"
 requires-python = ">=3.14"
 urls = { Repository = "https://github.com/inveniosoftware/invenio-sitemap" }
 
@@ -55,7 +55,6 @@ tests = [
   "invenio-search[opensearch2]>=3.0.0,<4.0.0",
   "pytest-black>=0.6.0",
   "pytest-invenio>=4.0.0,<5.0.0",
-  "sphinx>=4.5.0",
   "xmlschema>=4.3.2,<5.0.0",
 ]
 
@@ -109,6 +108,6 @@ add_ignore = ["D401"]
 
 [tool.pytest.ini_options]
 # ATTN: Remove --cov=invenio_sitemap --cov-report=term-missing when using breakpoint()
-addopts = '--black --isort --pydocstyle  --doctest-glob="*.rst" --doctest-modules --cov=invenio_sitemap --cov-report=term-missing'
+addopts = '--black --isort --pydocstyle --doctest-modules --cov=invenio_sitemap --cov-report=term-missing'
 minversion = "6.0"
-testpaths = ["docs", "tests", "invenio_sitemap"]
+testpaths = ["tests", "invenio_sitemap"]
